@@ -1,0 +1,2 @@
+# Retail-sales-Analytics-Dashboard-with-Predictive-insights
+Developed an end-to-end Retail Sales Analytics project using Python, SQL, and PowerBI. Conducted data cleaning, EDA, and forecasting with Prophet to uncover sales trends and predict future demand. Built an interactive dashboard to visualize KPIs, allowing data-driven decisions on product performance, regional sales, and inventory planning.
